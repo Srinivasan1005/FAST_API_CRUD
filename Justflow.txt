@@ -1,0 +1,25 @@
+
+'''
+fastapi_auth_project/
+│
+├── main.py
+├── config.py
+├── database.py
+├── models.py
+├── schemas.py
+│
+├── auth/
+│   ├── hashing.py
+│   ├── token_handler.py
+│   └── dependencies.py
+│
+├── routes/
+│   ├── user_routes.py
+│   └── student_routes.py
+│
+├── utils/
+│   └── logger.py
+│
+├── .env
+└── requirements.txt
+'''
